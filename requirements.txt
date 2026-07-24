@@ -1,4 +1,4 @@
 python-telegram-bot[job-queue]==21.6
-anthropic==0.39.0
+anthropic==1.44.0
 python-dotenv==1.0.1
 pytz==2024.2
